@@ -12,4 +12,4 @@
 [Documento](https://uvmx-my.sharepoint.com/:w:/g/personal/zs23020596_estudiantes_uv_mx/EXUkb1Ict9dHiW-fIxKYVMABz-qHMlTSNoTKhirv2JBU4A?e=TKHi30)
 
 ### FASE 4: Validación y Entrega del Software
-[Documento](https://uvmx-my.sharepoint.com/:w:/g/personal/zs23004701_estudiantes_uv_mx/EWCUcAgcK0lKgXNAIGVU7JABpHHn_Q8QUu9SdRJfaeS8zg?e=z4uAeL)
+[Documento](https://uvmx-my.sharepoint.com/:w:/g/personal/zs23004701_estudiantes_uv_mx/EWCUcAgcK0lKgXNAIGVU7JABZKMHmy12Og53q9dn6IsLyw?e=QcU7gN)
